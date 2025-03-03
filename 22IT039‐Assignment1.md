@@ -104,3 +104,14 @@ docker run -d -p 5550:5000 22it039-personal-api
 
 ![image](https://github.com/user-attachments/assets/2e47735a-d817-44e5-899e-283c068c9d37)
 
+
+
+
+
+11 docker hub pushed
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/f11ad7ca-ae1c-448e-b2f0-15e3b0884bd0)
