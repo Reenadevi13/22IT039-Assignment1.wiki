@@ -1,1 +1,10 @@
-Welcome to the 22IT039-Assignment1 wiki!
+1 I am created new repository called 22IT039-Assignment1 in github
+
+2 And I'm created new folder in that i am created personal.py file
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/1a5f2f31-b156-494f-96dd-3dacb73fd4d1)
+
