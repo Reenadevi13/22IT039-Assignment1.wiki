@@ -62,3 +62,15 @@
 
 ![image](https://github.com/user-attachments/assets/2b923327-d4ff-4fea-a502-e6f85a66e4ef)
 
+
+
+
+7 container
+docker run -d -p 5550:5000 22it039-personal-api
+
+
+
+
+![image](https://github.com/user-attachments/assets/f7f84fd5-09c9-436a-8055-85e0fff5c65d)
+
+
