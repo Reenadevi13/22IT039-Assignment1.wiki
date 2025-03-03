@@ -32,3 +32,17 @@
 
 ![image](https://github.com/user-attachments/assets/d0421947-14bb-40f0-9739-bb618c8ef32f)
 
+
+
+
+
+5 Likewise i am added dockerfile by using comment prompt
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/f7ba2869-bf47-4f02-8269-0b32f0226f66)
+
+
