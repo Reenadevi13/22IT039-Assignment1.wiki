@@ -74,3 +74,12 @@ docker run -d -p 5550:5000 22it039-personal-api
 ![image](https://github.com/user-attachments/assets/f7f84fd5-09c9-436a-8055-85e0fff5c65d)
 
 
+
+
+8 docker ps
+
+
+
+
+![image](https://github.com/user-attachments/assets/64bda4c0-b0e1-451f-ba2d-74dc378eed1e)
+
