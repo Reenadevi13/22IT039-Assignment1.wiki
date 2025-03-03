@@ -140,3 +140,43 @@ docker run -d -p 5550:5000 22it039-personal-api
 
 
 ![image](https://github.com/user-attachments/assets/daf373ac-42d0-4ca4-9174-f90664c3b05a)
+
+
+
+
+
+13 in same path i am created docker-compose.yml file
+
+
+
+
+
+my code is 
+
+
+
+version: "3.8"
+
+services:
+  personal-api:
+    image: "sathyapm1006/22it046-personal-api"
+    ports:
+      - "5005:5000"  
+    restart: always
+
+  personal-api-2:
+    image: "meghasreek25/22it020-personal-api"
+    ports:
+      - "5505:5000"  
+    restart: always
+
+  ml-model:
+    build:
+      context: .
+      dockerfile: Dockerfile-ml-model  # Ensures it builds from your Dockerfile
+    image: "reenayasotha/1214214-ml-model:latest"
+    ports:
+      - "6000:6000"  
+    restart: always
+    command: ["python", "ml-model.py"]
+
