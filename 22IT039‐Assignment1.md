@@ -195,3 +195,16 @@ services:
 
 ![image](https://github.com/user-attachments/assets/d5ecd696-f625-4cb1-95fc-4591db767168)
 
+
+
+
+
+14 my friend image
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/438aa24b-3693-4501-ac42-b2fc584b8539)
