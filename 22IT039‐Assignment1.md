@@ -50,3 +50,15 @@
 
 
 ![image](https://github.com/user-attachments/assets/0686c391-e6e0-4f65-8e21-e74fb205ae04)
+
+
+
+6 buiding image
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/2b923327-d4ff-4fea-a502-e6f85a66e4ef)
+
