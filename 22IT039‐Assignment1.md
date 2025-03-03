@@ -115,3 +115,16 @@ docker run -d -p 5550:5000 22it039-personal-api
 
 
 ![image](https://github.com/user-attachments/assets/f11ad7ca-ae1c-448e-b2f0-15e3b0884bd0)
+
+
+
+
+
+12 docker is ml file is pushed
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/feaa7fc2-2051-44b2-ae18-bf9b9bddd930)
+
