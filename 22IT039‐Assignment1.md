@@ -180,3 +180,13 @@ services:
     restart: always
     command: ["python", "ml-model.py"]
 
+
+
+
+![image](https://github.com/user-attachments/assets/36897b76-2d62-406b-874c-641507baf0a0)
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/2229c70d-76d9-4039-b4da-48da539522f6)
